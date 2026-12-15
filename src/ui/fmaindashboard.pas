@@ -309,12 +309,12 @@ end;
 
 procedure TMainDashboard.mnTutorialENClick(Sender: TObject);
 begin
-  OpenDocument(ExtractFilePath(Application.ExeName) + 'asset/help/tutorial_exoscope_en.pdf');
+  OpenDocument(ExtractFilePath(Application.ExeName) + 'assets/help/tutorial_exoscope_en.pdf');
 end;
 
 procedure TMainDashboard.mnTutorialIDClick(Sender: TObject);
 begin
-  OpenDocument(ExtractFilePath(Application.ExeName) + 'asset/help/tutorial_exoscope_id.pdf');
+  OpenDocument(ExtractFilePath(Application.ExeName) + 'assets/help/tutorial_exoscope_id.pdf');
 end;
 
 procedure TMainDashboard.mnAboutClick(Sender: TObject);
