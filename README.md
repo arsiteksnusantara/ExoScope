@@ -24,6 +24,8 @@ Rather than relying on 3D graphics, EXO-SCOPE builds tension through abstract da
 * **Audio:** BASS Audio Library
 
 
+## License
 
-## Download Binary Portable
-[Here](https://github.com/CodeInPas/Exoscope/releases/tag/Release01)
+This project is licensed under the GNU General Public License v3.0 — see the [LICENSE](LICENSE) file for details.  
+*(Note: `BASS` audio library is subject to its own licensing terms by Un4seen Developments.)*
+
